@@ -4,8 +4,7 @@ The purpose of the elevator is to lift the cube high enough and sweep it on to t
  
 //We have set a value for Spark and Talon to set the speed and direction of the elevator/sweeper.
 
-}
- public void lift(){
+    public void lift(){
     	ElevatorSpark.set(.5);
     }
     public void lower(){
@@ -26,7 +25,6 @@ The purpose of the elevator is to lift the cube high enough and sweep it on to t
     	ElevatorSpark.set(0);
     	
     }
-}
 	
 //The elevator is controlled by Spark and Sweeper is controlled by Talon.
 
