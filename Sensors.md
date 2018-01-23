@@ -35,7 +35,3 @@ Actual Code
     	return limitswitch2.get(); 
     	//We don't know yet 
     }
-}
-
-
-`
