@@ -10,7 +10,8 @@ Actual Code
     private final Ultrasonic ultrasonicSensor = RobotMap.sensorsUltrasonicSensor;
     private final DigitalInput limitswitch1 = RobotMap.sensorsLimitSwitch1; 
     private final DigitalInput limitswitch2 = RobotMap.sensorsLimitSwitch2; 
-    //METHODS
+    
+    METHODS
 
 ***
 
