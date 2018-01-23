@@ -27,6 +27,7 @@ The purpose of the elevator is to lift the cube high enough and sweep it on to t
     }
 	
 //The elevator is controlled by Spark and Sweeper is controlled by Talon.
+
     private final Spark ElevatorSpark = RobotMap.ElevatorSpark;
     private final SpeedController talon1 = RobotMap.elevatorTalon; 
 	
