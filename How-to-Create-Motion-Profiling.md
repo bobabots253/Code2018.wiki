@@ -33,6 +33,7 @@
 32) Done! 
 
 **important things to remember**
+
 width of robot = 2.83 feet,
 x value for all three starting points are 1.53,
 angle is always 0 unless want to turn robot,
