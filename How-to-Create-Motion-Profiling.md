@@ -33,12 +33,12 @@
 32) Done! 
 
 **important things to remember**
-width of robot = 2.83 feet
-x value for all three starting points are 1.53
-angle is always 0 unless want to turn robot
-center starting position point is (1.53,13.085)
-left starting position point is (1.53,23.085)
-right starting position point is (1.53,3.915)
-front of switch left position is (10.22,18)
-front of switch right position is (10.22,9) 
+width of robot = 2.83 feet,
+x value for all three starting points are 1.53,
+angle is always 0 unless want to turn robot,
+center starting position point is (1.53,13.085),
+left starting position point is (1.53,23.085),
+right starting position point is (1.53,3.915),
+front of switch left position is (10.22,18),
+front of switch right position is (10.22,9),
 increasing jerk increases time 
